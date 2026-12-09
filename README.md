@@ -4,6 +4,14 @@ An interactive map of how well wind, solar and batteries together can supply a c
 
 Published on Ember Labs. Developed by the Ember Futures team. It extends the [Solar + Battery Atlas](https://github.com/ember-labs-org/SolarBatteryAtlas_Labs) with onshore and offshore wind.
 
+## Owner
+
+| Role | Person |
+| :-- | :-- |
+| Owner | Daan Walter and Ani |
+| Backup | Carla Brown |
+| Team | Ember Futures |
+
 ## Repository layout
 
 | Path | What it is |
